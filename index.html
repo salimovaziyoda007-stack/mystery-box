@@ -1,0 +1,790 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mystery Box | Historical Mysteries</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    
+
+
+
+<style>
+    body {
+        font-family: Georgia, serif;
+        background-color: #A58B68;
+        color: #3B2A1A;
+        background-image:
+            radial-gradient(
+                ellipse at 10% 15%,
+                rgba(55, 32, 15, 0.28),
+                transparent 45%
+            ),
+            radial-gradient(
+                ellipse at 90% 85%,
+                rgba(55, 32, 15, 0.25),
+                transparent 45%
+            ),
+            linear-gradient(
+                135deg,
+                #B29A78,
+                #A58B68,
+                #927957
+            );
+        background-attachment: fixed;
+        scroll-behavior: smooth;
+    }
+
+    h1, h2, h3 {
+        color: #24180F;
+    }
+
+    p {
+        color: #3B2A1A;
+    }
+
+    a {
+        color: #49321F;
+    }
+
+    button {
+        cursor: pointer;
+    }
+</style>
+
+
+
+
+</head>
+
+
+
+
+    <!-- HEADER -->
+   <header class="bg-[#392719] text-[#E4D0AD] p-5"></header>
+
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+
+            <h1 class="text-2xl font-bold tracking-widest">
+                MYSTERY BOX
+            </h1>
+
+            <nav class="hidden md:flex gap-7">
+                <a href="#home" data-uz="Bosh sahifa" data-en="Home" class="hover:text-[#C99B65]">Bosh sahifa</a>
+                <a href="#cases" data-uz="Sirli voqealar" data-en="Cases" class="hover:text-[#C99B65]">Sirli voqealar</a>
+                <a href="#about" data-uz="Biz haqimizda" data-en="About" class="hover:text-[#C99B65]">Biz haqimizda</a>
+            </nav>
+
+            <button id="languageBtn"
+                class="border border-[#C99B65] px-4 py-2 rounded hover:bg-[#C99B65] transition">
+                EN
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section id="home" class="min-h-[520px] flex items-center justify-center text-center px-5">
+
+        <div class="max-w-3xl">
+
+            <p class="uppercase tracking-[5px] text-[#98704D] mb-5"
+                data-uz="Tarixning sirli sahifalari"
+                data-en="The mysterious pages of history">
+                Tarixning sirli sahifalari
+            </p>
+
+            <h2 class="text-5xl md:text-7xl font-bold mb-6">
+                MYSTERY BOX
+            </h2>
+
+            <p class="text-lg md:text-xl leading-relaxed mb-8"
+                data-uz="Haqiqiy tarixiy voqealar, sirli hodisalar va javobsiz savollar olamiga xush kelibsiz."
+                data-en="Welcome to the world of real historical events, mysterious cases and unanswered questions.">
+                Haqiqiy tarixiy voqealar, sirli hodisalar va javobsiz savollar olamiga xush kelibsiz.
+            </p>
+
+            <a href="#cases"
+                class="inline-block bg-[#76543B] text-white px-8 py-4 rounded hover:bg-[#503824] transition duration-300"
+                data-uz="Sirlarni ochish"
+                data-en="Explore the mysteries">
+                Sirlarni ochish
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- CASES SECTION -->
+   <section id="cases" class="bg-[#C5A477] py-20 px-5"></section>
+
+        <div class="max-w-6xl mx-auto">
+
+            <div class="text-center mb-12">
+
+                <p class="text-[#98704D] uppercase tracking-widest mb-3">
+                    CASE FILES
+                </p>
+
+                <h2 class="text-4xl font-bold"
+                    data-uz="Sirli tarixiy voqealar"
+                    data-en="Historical Mystery Cases">
+                    Sirli tarixiy voqealar
+                </h2>
+
+            </div>
+
+
+<div class="grid md:grid-cols-3 gap-8">
+
+    <!-- CASE 1 -->
+    <div class="bg-[#F8F1E6] p-7 rounded-lg shadow-md hover:-translate-y-2 transition duration-300">
+        <p class="text-[#A47A50] text-sm mb-3">MAXFIY ISH № 001</p>
+        <h3 class="text-2xl font-bold mb-4">Voynich qo‘lyozmasi</h3>
+        <p class="leading-relaxed mb-6">Sirli yozuvlar va g‘alati rasmlarga ega qadimiy kitob. Uning mazmuni hanuz to‘liq aniqlanmagan.</p>
+        <button onclick="showCase('voynich')" class="text-[#76543B] font-bold border-b-2 border-[#76543B] pb-1">Faylni ochish →</button>
+    </div>
+
+    <!-- CASE 2 -->
+    <div class="bg-[#F8F1E6] p-7 rounded-lg shadow-md hover:-translate-y-2 transition duration-300">
+        <p class="text-[#A47A50] text-sm mb-3">MAXFIY ISH № 002</p>
+        <h3 class="text-2xl font-bold mb-4">Mary Celeste kemasi</h3>
+        <p class="leading-relaxed mb-6">1872-yilda okeanda ekipajsiz topilgan kema. Uning odamlari taqdiri sir bo‘lib qolgan.</p>
+        <button onclick="showCase('mary')" class="text-[#76543B] font-bold border-b-2 border-[#76543B] pb-1">Faylni ochish →</button>
+    </div>
+
+    <!-- CASE 3 -->
+    <div class="bg-[#F8F1E6] p-7 rounded-lg shadow-md hover:-translate-y-2 transition duration-300">
+        <p class="text-[#A47A50] text-sm mb-3">MAXFIY ISH № 003</p>
+        <h3 class="text-2xl font-bold mb-4">Roanoke koloniyasi</h3>
+        <p class="leading-relaxed mb-6">Tarixdagi sirli yo‘qolgan koloniya. Uning aholisi taqdiri hanuz aniq emas.</p>
+        <button onclick="showCase('roanoke')" class="text-[#76543B] font-bold border-b-2 border-[#76543B] pb-1">Faylni ochish →</button>
+    </div>
+
+    <!-- CASE 4 -->
+    <div class="bg-[#F8F1E6] p-7 rounded-lg shadow-md hover:-translate-y-2 transition duration-300">
+        <p class="text-[#A47A50] text-sm mb-3">MAXFIY ISH № 004</p>
+        <h3 class="text-2xl font-bold mb-4">Dyatlov dovoni siri</h3>
+        <p class="leading-relaxed mb-6">1959-yilda Ural tog‘larida yuz bergan va ko‘plab savollar tug‘dirgan tarixiy hodisa.</p>
+        <button onclick="showCase('dyatlov')" class="text-[#76543B] font-bold border-b-2 border-[#76543B] pb-1">Faylni ochish →</button>
+    </div>
+
+    <!-- CASE 5 -->
+    <div class="bg-[#F8F1E6] p-7 rounded-lg shadow-md hover:-translate-y-2 transition duration-300">
+        <p class="text-[#A47A50] text-sm mb-3">MAXFIY ISH № 005</p>
+        <h3 class="text-2xl font-bold mb-4">Oak oroli xazinasi</h3>
+        <p class="leading-relaxed mb-6">Kanadadagi orolda yashirilgan bo‘lishi mumkin bo‘lgan afsonaviy xazina siri.</p>
+        <button onclick="showCase('oak')" class="text-[#76543B] font-bold border-b-2 border-[#76543B] pb-1">Faylni ochish →</button>
+    </div>
+
+    <!-- CASE 6 -->
+    <div class="bg-[#F8F1E6] p-7 rounded-lg shadow-md hover:-translate-y-2 transition duration-300">
+        <p class="text-[#A47A50] text-sm mb-3">MAXFIY ISH № 006</p>
+        <h3 class="text-2xl font-bold mb-4">Phaistos diski</h3>
+        <p class="leading-relaxed mb-6">Qadimgi Krit orolidan topilgan va belgilari hanuz to‘liq o‘qilmagan sirli disk.</p>
+        <button onclick="showCase('phaistos')" class="text-[#76543B] font-bold border-b-2 border-[#76543B] pb-1">Faylni ochish →</button>
+    </div>
+
+    <!-- CASE 7 -->
+    <div class="bg-[#F8F1E6] p-7 rounded-lg shadow-md hover:-translate-y-2 transition duration-300">
+        <p class="text-[#A47A50] text-sm mb-3">MAXFIY ISH № 007</p>
+        <h3 class="text-2xl font-bold mb-4">WOW! kosmik signali</h3>
+        <p class="leading-relaxed mb-6">1977-yilda kosmosdan qayd etilgan va manbasi aniqlanmagan noodatiy radio signal.</p>
+        <button onclick="showCase('wow')" class="text-[#76543B] font-bold border-b-2 border-[#76543B] pb-1">Faylni ochish →</button>
+    </div>
+
+    <!-- CASE 8 -->
+    <div class="bg-[#F8F1E6] p-7 rounded-lg shadow-md hover:-translate-y-2 transition duration-300">
+        <p class="text-[#A47A50] text-sm mb-3">MAXFIY ISH № 008</p>
+        <h3 class="text-2xl font-bold mb-4">Somerton odami</h3>
+        <p class="leading-relaxed mb-6">1948-yilda Avstraliya sohilida topilgan noma'lum shaxs bilan bog‘liq sirli voqea.</p>
+        <button onclick="showCase('somerton')" class="text-[#76543B] font-bold border-b-2 border-[#76543B] pb-1">Faylni ochish →</button>
+    </div>
+
+    <!-- CASE 9 -->
+    <div class="bg-[#F8F1E6] p-7 rounded-lg shadow-md hover:-translate-y-2 transition duration-300">
+        <p class="text-[#A47A50] text-sm mb-3">MAXFIY ISH № 009</p>
+        <h3 class="text-2xl font-bold mb-4">Antikitera mexanizmi</h3>
+        <p class="leading-relaxed mb-6">Qadimgi yunonlar yaratgan murakkab mexanik qurilma. Uning imkoniyatlari hayratlanarli.</p>
+        <button onclick="showCase('antikythera')" class="text-[#76543B] font-bold border-b-2 border-[#76543B] pb-1">Faylni ochish →</button>
+    </div>
+
+    <!-- CASE 10 -->
+    <div class="bg-[#F8F1E6] p-7 rounded-lg shadow-md hover:-translate-y-2 transition duration-300">
+        <p class="text-[#A47A50] text-sm mb-3">MAXFIY ISH № 010</p>
+        <h3 class="text-2xl font-bold mb-4">1518-yilgi raqs hodisasi</h3>
+        <p class="leading-relaxed mb-6">Fransiyaning Strasburg shahrida yuz bergan g‘alati tarixiy ommaviy hodisa.</p>
+        <button onclick="showCase('dancing')" class="text-[#76543B] font-bold border-b-2 border-[#76543B] pb-1">Faylni ochish →</button>
+    </div>
+
+    <!-- CASE 11 -->
+    <div class="bg-[#F8F1E6] p-7 rounded-lg shadow-md hover:-translate-y-2 transition duration-300">
+        <p class="text-[#A47A50] text-sm mb-3">MAXFIY ISH № 011</p>
+        <h3 class="text-2xl font-bold mb-4">Vulpitning yashil bolalari</h3>
+        <p class="leading-relaxed mb-6">XII asr Angliyasiga oid sirli rivoyat. Ikki bolaning g‘alati hikoyasi asrlar davomida saqlangan.</p>
+        <button onclick="showCase('woolpit')" class="text-[#76543B] font-bold border-b-2 border-[#76543B] pb-1">Faylni ochish →</button>
+    </div>
+
+    <!-- CASE 12 -->
+    <div class="bg-[#F8F1E6] p-7 rounded-lg shadow-md hover:-translate-y-2 transition duration-300">
+        <p class="text-[#A47A50] text-sm mb-3">MAXFIY ISH № 012</p>
+        <h3 class="text-2xl font-bold mb-4">Franklin ekspeditsiyasi</h3>
+        <p class="leading-relaxed mb-6">1845-yilda Arktikaga yo‘l olgan ikki kema va ularning ekipaji taqdiri haqidagi jumboq.</p>
+        <button onclick="showCase('franklin')" class="text-[#76543B] font-bold border-b-2 border-[#76543B] pb-1">Faylni ochish →</button>
+    </div>
+
+</div>
+
+
+
+                
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CASE DETAILS -->
+    
+<!-- CASE DETAILS -->
+
+<!-- SIRLI ISHLAR TAFSILOTI -->
+<section id="details" class="py-16 px-5 hidden">
+
+    <div class="max-w-4xl mx-auto bg-[#C4B08D] text-[#302018] p-6 md:p-8 rounded-lg shadow-xl">
+
+        <p class="text-sm tracking-widest mb-3">
+            MAXFIY TARIXIY ARXIV
+        </p>
+
+        <h2 id="caseTitle" class="text-3xl font-bold mb-5"></h2>
+
+        <p id="caseText" class="leading-relaxed mb-8"></p>
+
+        <h3 class="text-2xl font-bold mb-3">VOQEA TARIXI</h3>
+        <p id="caseHistory" class="leading-relaxed mb-8"></p>
+
+        <h3 class="text-2xl font-bold mb-3">VAQT JADVALI</h3>
+        <div id="caseTimeline" class="mb-8 space-y-3"></div>
+
+        <h3 class="text-2xl font-bold mb-3">TOPILGAN DALILLAR</h3>
+        <div id="caseEvidence" class="mb-8 space-y-3"></div>
+
+        <h3 class="text-2xl font-bold mb-3">ASOSIY NAZARIYALAR</h3>
+        <p id="caseTheory" class="leading-relaxed mb-8"></p>
+
+        <h3 class="text-2xl font-bold mb-3">DETEKTIV SINOVI</h3>
+
+        <p id="quizQuestion" class="font-bold mb-4"></p>
+
+        <div id="quizOptions" class="space-y-3"></div>
+
+        <p id="quizFeedback" class="mt-4 font-bold"></p>
+
+        <h3 class="text-2xl font-bold mt-8 mb-3">YAKUNIY HOLAT</h3>
+        <p id="caseStatus" class="mb-8 font-bold"></p>
+
+        <h3 class="text-2xl font-bold mb-3">FOYDALANILGAN MANBALAR</h3>
+        <div id="caseSources" class="mb-8 space-y-2"></div>
+
+        <button onclick="closeCase()"
+            class="bg-[#49321F] text-[#F0DFC0] px-7 py-3 rounded hover:bg-[#302018] transition">
+            ARXIVNI YOPISH
+        </button>
+
+    </div>
+</section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-20 px-5 text-center">
+
+        <div class="max-w-2xl mx-auto">
+
+            <p class="text-[#98704D] tracking-widest mb-3">ABOUT THE PROJECT</p>
+
+            <h2 class="text-4xl font-bold mb-6"
+                data-uz="Biz haqimizda"
+                data-en="About Us">
+                Biz haqimizda
+            </h2>
+
+            <p class="leading-relaxed"
+                data-uz="Mystery Box — tarixiy sirlarni o'rganish, dalillarni tahlil qilish va o'tmishdagi voqealarni yaxshiroq tushunish uchun yaratilgan ta'limiy loyiha."
+                data-en="Mystery Box is an educational project created to explore historical mysteries, examine evidence and better understand events of the past.">
+                Mystery Box — tarixiy sirlarni o'rganish, dalillarni tahlil qilish va o'tmishdagi voqealarni yaxshiroq tushunish uchun yaratilgan ta'limiy loyiha.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="bg-[#30251F] text-[#F3EBDD] text-center p-7">
+
+        <h2 class="text-xl font-bold tracking-widest mb-3">
+            MYSTERY BOX
+        </h2>
+
+        <p class="text-sm text-[#C9B9A5]">
+            Every mystery has a story. Every story has a truth.
+        </p>
+
+        <p class="text-xs mt-5 text-[#A99A88]">
+            © 2026 Mystery Box. Educational Project.
+        </p>
+
+    </footer>
+
+
+    <script>
+
+
+
+const cases = {
+
+    voynich: {
+        title: "1. Voynich qo‘lyozmasi",
+        text: "XV asrga oid sirli kitob. Undagi yozuvlarni hozirgacha hech kim ishonchli tarzda to‘liq o‘qiy olmagan.",
+        history: "1912-yilda kitob sotuvchisi Uilfrid Voynich ushbu qo‘lyozmani qo‘lga kiritgan. Keyinchalik uning pergament sahifalari XV asr boshlarida tayyorlanganligi aniqlangan. Kitobda noma'lum yozuvlar, o‘simliklar, yulduz xaritalari va g‘alati diagrammalar mavjud.",
+        timeline: [
+            "XV asr boshi — qo‘lyozma sahifalari yaratilgan.",
+            "1912-yil — Uilfrid Voynich qo‘lyozmani topgan.",
+            "2009-yil — pergamentning yoshi radiokarbon usulida tekshirilgan."
+        ],
+        evidence: [
+            "Noma'lum alifboga o‘xshash yozuvlar mavjud.",
+            "Kitobda ko‘plab o‘simlik rasmlari bor.",
+            "Ayrim sahifalarda astronomik diagrammalar tasvirlangan.",
+            "Matnning ma'nosi bo‘yicha umumiy ilmiy kelishuv yo‘q."
+        ],
+        theory: "Asosiy nazariyalar: bu yo‘qolgan til bo‘lishi, maxsus kodlangan matn bo‘lishi yoki o‘rta asrlardagi ilmiy asar bo‘lishi mumkin. Hozircha hech bir nazariya to‘liq isbotlanmagan.",
+        question: "Voynich qo‘lyozmasining eng katta siri nimada?",
+        options: [
+            "Uning muallifi qirol bo‘lganida",
+            "Yozuvlarining ma'nosi aniqlanmaganida",
+            "Uning barcha sahifalari yo‘qolganida"
+        ],
+        answer: 1,
+        status: "HALI YECHILMAGAN — qo‘lyozma yozuvlari to‘liq izohlanmagan.",
+        sources: ["Yel universiteti Beinecke kutubxonasi", "Voynich qo‘lyozmasining raqamli arxivi"]
+    },
+
+    mary: {
+        title: "2. Mary Celeste kemasi",
+        text: "1872-yilda Atlantika okeanida odamlarsiz topilgan savdo kemasi. Kemaning tashlab ketilish sababi hanuz aniq emas.",
+        history: "Mary Celeste kemasi Nyu-Yorkdan Italiyaga yo‘l olgan edi. Keyinchalik boshqa bir kema uni okeanda ekipajsiz holatda uchratgan. Kema suzishga yaroqli bo‘lgan, ammo undagi odamlar yo‘q edi. Ekipajning nima sababdan kemani tark etgani haqida turli taxminlar mavjud.",
+        timeline: [
+            "1872-yil 7-noyabr — kema Nyu-Yorkdan yo‘lga chiqqan.",
+            "1872-yil 25-noyabr — kemadan oxirgi yozuvlardan biri qayd etilgan.",
+            "1872-yil dekabr — Mary Celeste ekipajsiz topilgan."
+        ],
+        evidence: [
+            "Kema okeanda suzib yurgan holatda topilgan.",
+            "Ekipaj kemada bo‘lmagan.",
+            "Kemaning yukining katta qismi saqlanib qolgan.",
+            "Ekipajning ketish sababi haqida aniq hujjat topilmagan."
+        ],
+        theory: "Nazariyalardan biri — dengizdagi ob-havo va kema xavfsizligi haqidagi xavotirlar ekipajni kemani tark etishga undagan bo‘lishi mumkin. Boshqa taxminlar orasida texnik muammolar ham bor. Hech biri qat'iy isbotlanmagan.",
+        question: "Mary Celeste nima sababdan mashhur bo‘lib ketgan?",
+        options: [
+            "Ekipajsiz topilgani uchun",
+            "Dunyodagi eng katta kema bo‘lgani uchun",
+            "Uchib ketgani uchun"
+        ],
+        answer: 0,
+        status: "ANIQ YECHIM YO‘Q — ekipajning ketish sababi noma'lum.",
+        sources: ["Encyclopaedia Britannica — Mary Celeste", "Dengiz tarixi bo‘yicha tarixiy arxivlar"]
+    },
+
+    roanoke: {
+        title: "3. Yo‘qolgan Roanoke koloniyasi",
+        text: "XVI asrda Shimoliy Amerikada tashkil etilgan ingliz koloniyasi. Uning aholisi keyinchalik izsiz yo‘qolgandek ko‘ringan.",
+        history: "1587-yilda Jon Uayt boshchiligida ko‘chmanchilar Roanoke oroliga kelishgan. Bir muddatdan keyin Uayt yordam olish uchun Angliyaga qaytgan. U orolga qaytib kelganida esa koloniyaning avvalgi aholisi yo‘q edi. U yerda faqat CROATOAN yozuvi topilgan.",
+        timeline: [
+            "1585-yil — Roanoke hududida dastlabki ingliz koloniyasi tashkil etilgan.",
+            "1587-yil — yangi ko‘chmanchilar kelgan.",
+            "1590-yil — Jon Uayt qaytib kelib, aholini topa olmagan."
+        ],
+        evidence: [
+            "Koloniya hududida CROATOAN yozuvi topilgan.",
+            "Aholining yashagan joylari mavjud bo‘lgan.",
+            "Jon Uaytning qaytish safariga oid yozuvlar saqlangan.",
+            "Aholining keyingi hayotini tasdiqlovchi aniq ma'lumotlar yetarli emas."
+        ],
+        theory: "Tarixchilar aholining boshqa mahalliy jamoalar bilan birlashgani, boshqa joyga ko‘chib ketgani yoki og‘ir sharoitlar sabab tarqalib ketgani haqida fikr yuritadilar. CROATOAN yozuvi muhim dalil hisoblanadi, lekin yakuniy javob emas.",
+        question: "Koloniya hududida qanday yozuv topilgan?",
+        options: ["ATLANTIS", "CROATOAN", "VOYNICH"],
+        answer: 1,
+        status: "YECHIMI TO‘LIQ ANIQLANMAGAN — aholining keyingi taqdiri noma'lum.",
+        sources: ["AQSh Milliy bog‘lar xizmati", "Roanoke tarixiy tadqiqotlari"]
+    },
+
+    dyatlov: {
+        title: "4. Dyatlov dovoni siri",
+        text: "1959-yilda Ural tog‘larida sayohatga chiqqan bir guruh sayyohlar bilan bog‘liq tarixiy jumboq.",
+        history: "Igor Dyatlov boshchiligidagi sayyohlar guruhi Ural tog‘larida qishki sayohatga chiqqan. Belgilangan vaqtda ular qaytib kelmagach, qidiruv ishlari boshlangan. Guruh a'zolari topilgan, ammo voqealarning ayrim tafsilotlari uzoq vaqt davomida bahslarga sabab bo‘lgan.",
+        timeline: [
+            "1959-yil yanvar — sayohat boshlangan.",
+            "1959-yil fevral — guruh bilan aloqa uzilgan.",
+            "1959-yil fevral–may — qidiruv va tekshiruv ishlari olib borilgan.",
+            "2020-yil — Rossiya rasmiy tekshiruvida qor ko‘chkisi ehtimoli qayta ko‘rib chiqilgan."
+        ],
+        evidence: [
+            "Sayohat kundaliklari va fotosuratlar saqlangan.",
+            "Lager joylashgan hudud tekshirilgan.",
+            "Ob-havo va qor sharoitlari o‘rganilgan.",
+            "Keyingi ilmiy tadqiqotlarda qor ko‘chkisi ehtimoli tahlil qilingan."
+        ],
+        theory: "Asosiy ilmiy izohlardan biri — qor ko‘chkisi yoki qor qatlamining siljishi. Ayrim tadqiqotchilar murakkab ob-havo sharoitlarini ham muhim omil deb hisoblashadi. Barcha tafsilotlar bo‘yicha yagona fikr mavjud emas.",
+        question: "2020-yildagi rasmiy izohda qaysi tabiiy hodisa ko‘rib chiqilgan?",
+        options: ["Zilzila", "Qor ko‘chkisi", "Vulqon otilishi"],
+        answer: 1,
+        status: "AYRIM SABABLARI IZOHlangan — voqeaning barcha tafsilotlari bo‘yicha bahslar davom etadi.",
+        sources: ["Rossiya rasmiy tekshiruv materiallari", "Nature ilmiy jurnali — qor ko‘chkisi tadqiqoti"]
+    },
+
+    oak: {
+        title: "5. Oak oroli xazinasi",
+        text: "Kanadadagi Oak orolida yer ostida yashirilgan bo‘lishi mumkin bo‘lgan xazina haqidagi uzoq davom etgan sir.",
+        history: "1795-yilda orolda g‘alati chuqurlik topilgani haqida ma'lumotlar tarqalgan. Keyinchalik turli odamlar bu hududni qazib, yashirin boylikni topishga harakat qilishgan. Biroq xazina mavjudligini tasdiqlaydigan ishonchli dalil hozirgacha aniqlanmagan.",
+        timeline: [
+            "1795-yil — dastlabki chuqurlik haqida xabarlar paydo bo‘lgan.",
+            "1800-yillar — qidiruv va qazish ishlari boshlangan.",
+            "1900-yillar — yangi izlanishlar davom etgan.",
+            "XXI asr — orol yana keng ko‘lamli tadqiqotlar markaziga aylangan."
+        ],
+        evidence: [
+            "Orolda eski qazish izlari mavjud.",
+            "Turli davrlarga tegishli buyumlar topilgan.",
+            "Yer osti inshootlari haqidagi taxminlar mavjud.",
+            "Katta xazina topilgani tasdiqlanmagan."
+        ],
+        theory: "Ba'zilar bu joyda qimmatbaho xazina yashirilgan deb hisoblashadi. Boshqalar topilmalarni oddiy tarixiy faoliyat yoki tabiiy jarayonlar bilan izohlashadi.",
+        question: "Oak orolidagi izlanishlarning asosiy maqsadi nima?",
+        options: ["Qadimiy xazinani topish", "Yangi shahar qurish", "Orolni sotish"],
+        answer: 0,
+        status: "ISBOTLANMAGAN — afsonaviy xazina topilgani tasdiqlanmagan.",
+        sources: ["Nova Scotia tarixiy arxivlari", "Oak Island tarixiy tadqiqotlari"]
+    },
+
+    phaistos: {
+        title: "6. Phaistos diski",
+        text: "Krit orolidan topilgan, undagi belgilar ma'nosi hanuz to‘liq aniqlanmagan qadimiy loy buyum.",
+        history: "1908-yilda italiyalik arxeolog Luidji Pernye Krit orolidagi Phaistos saroyi hududida diskni topgan. Uning ikki tomonida maxsus belgilar spiral shaklida joylashtirilgan. Belgilarning ma'nosi va diskning vazifasi haqida ko‘plab ilmiy bahslar mavjud.",
+        timeline: [
+            "Taxminan miloddan avvalgi II ming yillik — disk yaratilgan deb taxmin qilinadi.",
+            "1908-yil — disk arxeologik qazish vaqtida topilgan.",
+            "XX–XXI asrlar — belgilarni tushuntirish bo‘yicha ko‘plab tadqiqotlar olib borilgan."
+        ],
+        evidence: [
+            "Diskning ikki tomonida belgilar mavjud.",
+            "Belgilar spiral shaklida joylashtirilgan.",
+            "Belgilar loyga maxsus shakllar yordamida tushirilgan.",
+            "Matnning aniq tarjimasi mavjud emas."
+        ],
+        theory: "Disk diniy matn, marosim yozuvi, kalendar yoki boshqa maqsadlarda ishlatilgan bo‘lishi mumkin. Biroq uning vazifasi va yozuvining ma'nosi aniq emas.",
+        question: "Phaistos diski qayerdan topilgan?",
+        options: ["Misr", "Krit oroli", "Yaponiya"],
+        answer: 1,
+        status: "YECHILMAGAN — belgilar ma'nosi haqida yakdil ilmiy xulosa yo‘q.",
+        sources: ["Krit arxeologiya muzeyi", "Qadimgi Krit arxeologiyasi tadqiqotlari"]
+    },
+
+    wow: {
+        title: "7. WOW! signali",
+        text: "1977-yilda kosmosdan qayd etilgan noodatiy radio signal. Uning aniq manbasi hozirgacha aniqlanmagan.",
+        history: "Astronom Jerri Eyman Ogayo shtatidagi Big Ear radio teleskopi ma'lumotlarini ko‘rib chiqayotganda noodatiy signalni payqagan. U ma'lumot yoniga WOW! deb yozgan. Shu sababli signal tarixda shu nom bilan tanilgan. Keyinchalik aynan shu signalni takroran qayd etishning imkoni bo‘lmagan.",
+        timeline: [
+            "1977-yil 15-avgust — noodatiy signal qayd etilgan.",
+            "1977-yil — Jerri Eyman ma'lumotga WOW! deb belgi qo‘ygan.",
+            "Keyingi yillar — signal manbasini aniqlash uchun izlanishlar davom etgan."
+        ],
+        evidence: [
+            "Signal radio teleskop ma'lumotlarida qayd etilgan.",
+            "Signalning davomiyligi taxminan 72 soniya bo‘lgan.",
+            "Signal odatiy shovqindan farqli ko‘rinishga ega bo‘lgan.",
+            "Uning manbasi ishonchli tarzda aniqlanmagan."
+        ],
+        theory: "Tabiiy kosmik manba, noma'lum astronomik jarayon yoki yer ustidagi radio aralashuv ehtimollari muhokama qilingan. Uni begona sivilizatsiya yuborgan degan fikr isbotlanmagan.",
+        question: "Signalga nima sababdan WOW! nomi berilgan?",
+        options: ["Teleskop nomi shunday bo‘lgani uchun", "Olim ma'lumot yoniga WOW! deb yozgani uchun", "Signalni radio boshlovchi yuborgani uchun"],
+        answer: 1,
+        status: "MANBASI ANIQLANMAGAN — begona hayot bilan bog‘liqligi isbotlanmagan.",
+        sources: ["Ohio State University radio observatoriyasi tarixi", "SETI ilmiy tadqiqotlari"]
+    },
+
+    somerton: {
+        title: "8. Somerton odami siri",
+        text: "1948-yilda Avstraliyaning Somerton sohilida topilgan noma'lum shaxs bilan bog‘liq tarixiy jumboq.",
+        history: "1948-yilda Avstraliyaning Adelaida shahri yaqinidagi Somerton sohilida bir erkakning jasadi topilgan. Uning shaxsi va hayoti uzoq vaqt davomida noma'lum bo‘lib qolgan. Voqea atrofida turli taxminlar paydo bo‘lgan. Keyingi yillarda DNK tadqiqotlari orqali shaxsini aniqlashga urinishlar olib borilgan.",
+        timeline: [
+            "1948-yil 1-dekabr — Somerton sohilida noma'lum shaxs topilgan.",
+            "1949-yil — shaxsini aniqlashga qaratilgan tekshiruvlar davom etgan.",
+            "2022-yil — DNK tadqiqotlari asosida shaxsni aniqlash bo‘yicha yangi da'vo e'lon qilingan."
+        ],
+        evidence: [
+            "Shaxsning kiyimlari va shaxsiy buyumlari tekshirilgan.",
+            "Tergov davomida turli yozuvlar o‘rganilgan.",
+            "Ishga oid eski fotosuratlar va hujjatlar saqlangan.",
+            "DNK tahlili yordamida shaxsni aniqlashga urinishlar bo‘lgan."
+        ],
+        theory: "Uzoq vaqt davomida josuslik, shaxsiy sirlar va tasodifiy voqea kabi taxminlar ilgari surilgan. Keyingi DNK tadqiqotlari shaxsni aniqlashda muhim qadam bo‘lgan, ammo barcha tarixiy savollar to‘liq hal etilgan deb bo‘lmaydi.",
+        question: "Somerton ishi qaysi davlatda yuz bergan?",
+        options: ["Avstraliya", "Kanada", "Fransiya"],
+        answer: 0,
+        status: "YANGI MA'LUMOTLAR MAVJUD — shaxsni aniqlash bo‘yicha DNK tadqiqotlari olib borilgan.",
+        sources: ["South Australian Police tarixiy materiallari", "Avstraliya milliy arxivlari"]
+    },
+
+    antikythera: {
+        title: "9. Antikitera mexanizmi",
+        text: "Qadimgi yunon davriga oid murakkab mexanik qurilma. U osmon jismlarining harakatini hisoblash uchun ishlatilgan.",
+        history: "1901-yilda Antikitera oroli yaqinidagi qadimiy kema qoldiqlaridan g‘alati bronza qurilma topilgan. Dastlab uning vazifasi tushunilmagan. Keyinchalik ilmiy tekshiruvlar uning tishli g‘ildiraklardan tashkil topgan astronomik hisoblash qurilmasi ekanini ko‘rsatgan.",
+        timeline: [
+            "Taxminan miloddan avvalgi II–I asrlar — mexanizm yaratilgan.",
+            "Miloddan avvalgi I asr — qurilma kema halokati bilan bog‘liq tarixiy qatlamda qolgan.",
+            "1901-yil — qurilma suv ostidan topilgan.",
+            "XXI asr — zamonaviy tasvirlash usullari bilan chuqur o‘rganilgan."
+        ],
+        evidence: [
+            "Qurilmada ko‘plab bronza tishli g‘ildiraklar mavjud.",
+            "Unda astronomik hisob-kitoblarga oid yozuvlar bor.",
+            "Rentgen tekshiruvlari ichki tuzilishini ko‘rsatgan.",
+            "U qadimgi texnologiya tarixida muhim topilma hisoblanadi."
+        ],
+        theory: "Olimlarning fikricha, qurilma Quyosh va Oy harakatlarini, shuningdek ayrim astronomik davrlarni hisoblashda ishlatilgan. Uning barcha mexanik imkoniyatlari hali ham o‘rganilmoqda.",
+        question: "Antikitera mexanizmi asosan nima uchun ishlatilgan?",
+        options: ["Ovqat pishirish", "Astronomik hisoblash", "Dengizda baliq tutish"],
+        answer: 1,
+        status: "ASOSIY VAZIFASI ANIQLANGAN — ayrim mexanik tafsilotlari tadqiq qilinmoqda.",
+        sources: ["Gretsiya milliy arxeologiya muzeyi", "Antikythera Mechanism Research Project"]
+    },
+
+    dancing: {
+        title: "10. 1518-yilgi raqs hodisasi",
+        text: "Fransiyaning Strasburg shahrida yuz bergan g‘alati tarixiy hodisa. Ayrim odamlar uzoq vaqt davomida raqsga tushgani haqidagi yozuvlar saqlangan.",
+        history: "1518-yilda Strasburg shahrida bir ayolning ko‘chada raqsga tusha boshlagani haqida tarixiy ma'lumotlar mavjud. Keyinchalik boshqa odamlar ham unga qo‘shilgani qayd etilgan. Hodisa o‘sha davr hujjatlarida tasvirlangan va tarixchilar tomonidan turli usullarda izohlangan.",
+        timeline: [
+            "1518-yil iyul — Strasburgda noodatiy raqs hodisasi boshlangan.",
+            "1518-yil yoz — hodisa haqida shahar hujjatlarida ma'lumotlar paydo bo‘lgan.",
+            "Keyingi davr — tarixchilar hodisaning sabablarini o‘rganishni davom ettirgan."
+        ],
+        evidence: [
+            "O‘sha davrga oid tarixiy yozuvlar mavjud.",
+            "Hodisa shahar tarixiy hujjatlarida qayd etilgan.",
+            "Turli tarixchilar hodisani mustaqil ravishda o‘rgangan.",
+            "Hodisaning aniq sababi isbotlanmagan."
+        ],
+        theory: "Ba'zi nazariyalarda ommaviy ruhiy ta'sir va kuchli ijtimoiy stress muhim omil sifatida ko‘rsatiladi. Boshqa taxminlar orasida oziq-ovqat bilan bog‘liq omillar ham bor. Hech bir izoh barcha tafsilotlarni to‘liq tushuntirmaydi.",
+        question: "Raqs hodisasi qaysi yilda yuz bergan?",
+        options: ["1518-yil", "1812-yil", "1918-yil"],
+        answer: 0,
+        status: "SABABI BAHSLI — tarixiy hodisa, uning aniq izohi mavjud emas.",
+        sources: ["Strasburg shahar tarixiy arxivlari", "Tarixiy tibbiyot va ijtimoiy tarix tadqiqotlari"]
+    },
+
+    woolpit: {
+        title: "11. Vulpitning yashil bolalari",
+        text: "XII asr Angliyasiga oid tarixiy rivoyat. Yashil terili ikki bola haqida hikoya qilinadi.",
+        history: "Angliyaning Vulpit qishlog‘i bilan bog‘liq o‘rta asr yozuvlarida yashil terili ikki bola haqida hikoya uchraydi. Rivoyatga ko‘ra, bolalar odatiy bo‘lmagan tilda gaplashgan va dastlab boshqa ovqatlarni iste'mol qilishdan bosh tortgan. Hikoya asrlar davomida turli izohlarga sabab bo‘lgan.",
+        timeline: [
+            "XII asr — bolalar haqidagi voqea yuz bergani rivoyat qilinadi.",
+            "XIII asr — tarixiy yozuvlarda hikoya qayd etilgan.",
+            "Keyingi asrlar — rivoyatning turli talqinlari paydo bo‘lgan."
+        ],
+        evidence: [
+            "Uilyam Nyuburg asarida hikoya keltirilgan.",
+            "Ralf Koggeshall yozuvlarida ham voqea tilga olingan.",
+            "Bolalarning kelib chiqishini tasdiqlovchi mustaqil dalillar yo‘q.",
+            "Rivoyatning tarixiy va afsonaviy qismlari ajratilmagan."
+        ],
+        theory: "Ba'zi tarixchilar hikoyani boshqa hududdan kelgan bolalar haqidagi noto‘g‘ri talqin deb hisoblaydi. Boshqa izohlarda kasallik yoki afsonaviy hikoya ehtimoli ko‘riladi.",
+        question: "Yashil bolalar haqidagi hikoya qaysi mamlakatga tegishli?",
+        options: ["Angliya", "Misr", "Hindiston"],
+        answer: 0,
+        status: "TARIXIY RIVOYAT — voqeaning barcha tafsilotlari tasdiqlanmagan.",
+        sources: ["Uilyam Nyuburgning tarixiy asarlari", "Ralf Koggeshallning o‘rta asr yozuvlari"]
+    },
+
+    franklin: {
+        title: "12. Franklin ekspeditsiyasi",
+        text: "1845-yilda Arktikaga yo‘l olgan ingliz ekspeditsiyasi. Ikki kema va ularning ekipaji taqdiri uzoq vaqt noma'lum bo‘lib qolgan.",
+        history: "Jon Franklin boshchiligidagi ekspeditsiya Shimoli-g‘arbiy dengiz yo‘lini o‘rganish uchun safarga chiqqan. Ekspeditsiya tarkibida Erebus va Terror kemalari bo‘lgan. Ular bilan aloqa uzilgach, ko‘plab qidiruv safarlari tashkil etilgan. Keyinchalik kemalarning qoldiqlari topilgan.",
+        timeline: [
+            "1845-yil — ekspeditsiya Angliyadan yo‘lga chiqqan.",
+            "1848-yil — kemalar muzlar orasida qolib ketgani haqida xabarlar mavjud.",
+            "1850-yillar — qidiruv ekspeditsiyalari tashkil etilgan.",
+            "2014-yil — HMS Erebus qoldiqlari topilgan.",
+            "2016-yil — HMS Terror qoldiqlari topilgan."
+        ],
+        evidence: [
+            "Ekspeditsiyaga oid tarixiy hujjatlar saqlangan.",
+            "Erebus kemasining qoldiqlari topilgan.",
+            "Terror kemasining qoldiqlari ham aniqlangan.",
+            "Mahalliy inuit jamoalarining tarixiy ma'lumotlari tadqiqotlarda muhim o‘rin tutadi."
+        ],
+        theory: "Ekspeditsiyaning muvaffaqiyatsiz tugashiga muzliklar, qattiq iqlim, oziq-ovqat va sog‘liq bilan bog‘liq muammolar sabab bo‘lgan bo‘lishi mumkin. Kemalar topilgan bo‘lsa-da, barcha ekipaj a'zolarining taqdiri to‘liq aniqlanmagan.",
+        question: "Franklin ekspeditsiyasida nechta asosiy kema bo‘lgan?",
+        options: ["Bitta", "Ikkita", "Beshta"],
+        answer: 1,
+        status: "QISMAN YECHILGAN — kemalar topilgan, ammo barcha tafsilotlar aniqlanmagan.",
+        sources: ["Parks Canada", "Kanada tarixiy muzeylari", "Britaniya dengiz tarixi arxivlari"]
+    }
+
+};
+
+
+// ELEMENTLARNI OLIB OLISH
+
+const details = document.getElementById("details");
+
+
+// RO‘YXATDAGI ISHNI OCHISH
+
+function showCase(caseName) {
+
+    const selectedCase = cases[caseName];
+
+    if (!selectedCase) {
+        alert("Bunday arxiv topilmadi!");
+        return;
+    }
+
+    document.getElementById("caseTitle").textContent = selectedCase.title;
+
+    document.getElementById("caseText").textContent = selectedCase.text;
+
+    document.getElementById("caseHistory").textContent = selectedCase.history;
+
+    document.getElementById("caseTheory").textContent = selectedCase.theory;
+
+    document.getElementById("caseStatus").textContent = selectedCase.status;
+
+    document.getElementById("quizQuestion").textContent = selectedCase.question;
+
+    document.getElementById("quizFeedback").textContent = "";
+
+    // VAQT JADVALINI CHIQARISH
+
+    const timeline = document.getElementById("caseTimeline");
+    timeline.replaceChildren();
+
+    selectedCase.timeline.forEach(function(item) {
+
+        const p = document.createElement("p");
+        p.className = "bg-[#E5D5B5] p-3 rounded";
+        p.textContent = "◈ " + item;
+
+        timeline.appendChild(p);
+
+    });
+
+
+    // DALILLARNI CHIQARISH
+
+    const evidence = document.getElementById("caseEvidence");
+    evidence.replaceChildren();
+
+    selectedCase.evidence.forEach(function(item) {
+
+        const p = document.createElement("p");
+        p.className = "bg-[#E5D5B5] p-3 rounded";
+        p.textContent = "▸ " + item;
+
+        evidence.appendChild(p);
+
+    });
+
+
+    // DETEKTIV TESTINI CHIQARISH
+
+    const options = document.getElementById("quizOptions");
+    options.replaceChildren();
+
+    selectedCase.options.forEach(function(option, index) {
+
+        const button = document.createElement("button");
+
+        button.textContent = String.fromCharCode(65 + index) + ". " + option;
+
+        button.className =
+            "block w-full text-left bg-[#E5D5B5] hover:bg-[#D5BE96] p-4 rounded transition";
+
+        button.addEventListener("click", function() {
+
+            const feedback = document.getElementById("quizFeedback");
+
+            if (index === selectedCase.answer) {
+
+                feedback.textContent = "✓ To‘g‘ri! Siz haqiqiy detektiv kabi fikrladingiz!";
+                feedback.className = "mt-4 font-bold text-green-900";
+
+            } else {
+
+                feedback.textContent = "✗ Bu javob noto‘g‘ri. Yana bir bor urinib ko‘ring!";
+                feedback.className = "mt-4 font-bold text-red-900";
+
+            }
+
+        });
+
+        options.appendChild(button);
+
+    });
+
+
+    // MANBALARNI CHIQARISH
+
+    const sources = document.getElementById("caseSources");
+    sources.replaceChildren();
+
+    selectedCase.sources.forEach(function(item) {
+
+        const p = document.createElement("p");
+        p.className = "bg-[#E5D5B5] p-3 rounded";
+        p.textContent = "📚 " + item;
+
+        sources.appendChild(p);
+
+    });
+
+
+    // ARXIVNI OCHISH
+
+    details.classList.remove("hidden");
+
+    details.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+
+}
+
+
+// ARXIVNI YOPISH
+
+function closeCase() {
+
+    details.classList.add("hidden");
+
+}
+
+
+// TIL ALMASHTIRISH KODI OLIB TASHLANDI
+</script>
+
+</body>
+
+</html>
